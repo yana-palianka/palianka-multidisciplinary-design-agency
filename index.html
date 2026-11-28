@@ -779,6 +779,19 @@
   .ring:hover::before,
   .ring:has(:focus-visible)::before { opacity: 1; }
 
+  /* Cards with a 1px border (project cards, reviews, contacts): the frame lies over that border and is 3px thick,
+     so hover shows one gradient edge with no grey line outside it */
+  .project-card.ring::before,
+  .review.ring::before,
+  .contact.ring::before { inset: -1px; padding: 3px; }
+
+  .project-card.ring:hover,
+  .review.ring:hover,
+  .contact.ring:hover,
+  .project-card.ring:has(:focus-visible),
+  .review.ring:has(:focus-visible),
+  .contact.ring:has(:focus-visible) { border-color: transparent; }
+
   .bn-ring { display: block; width: fit-content; border-radius: var(--radius-sm); }
 
   /* B2B banners have no hover frame */
@@ -2243,24 +2256,6 @@
             <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-1spin-01-600.webp" srcset="banners/s/b2b-1spin-01-600.webp 600w, banners/s/b2b-1spin-01-1080.webp 1080w" sizes="(max-width: 640px) 90vw, 760px" width="1080" height="608" alt="One Spin for Win banner 1" loading="lazy" decoding="async" draggable="false"></span><figcaption>One Spin for Win</figcaption></figure>
             <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-1spin-02-600.webp" srcset="banners/s/b2b-1spin-02-600.webp 600w, banners/s/b2b-1spin-02-1080.webp 1080w" sizes="(max-width: 640px) 90vw, 760px" width="1080" height="608" alt="One Spin for Win banner 2" loading="lazy" decoding="async" draggable="false"></span><figcaption>One Spin for Win</figcaption></figure>
             <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-1spin-03-600.webp" srcset="banners/s/b2b-1spin-03-600.webp 600w, banners/s/b2b-1spin-03-1080.webp 1080w" sizes="(max-width: 640px) 90vw, 760px" width="1080" height="608" alt="One Spin for Win banner 3" loading="lazy" decoding="async" draggable="false"></span><figcaption>One Spin for Win</figcaption></figure>
-          </div>
-        </div>
-      </div>
-      <div class="bn-group">
-        <h3 class="bn-label">Banners <span class="muted">Big Gaming</span></h3>
-        <div class="bn-row bn-row--post" role="group" aria-roledescription="carousel" aria-label="Big Gaming banners: 11. Drag, swipe or use the arrow keys to scroll." tabindex="0">
-          <div class="bn-track">
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-01-600.webp" srcset="banners/s/b2b-bgaming-01-600.webp 600w, banners/s/b2b-bgaming-01-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 1" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-02-600.webp" srcset="banners/s/b2b-bgaming-02-600.webp 600w, banners/s/b2b-bgaming-02-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 2" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-03-600.webp" srcset="banners/s/b2b-bgaming-03-600.webp 600w, banners/s/b2b-bgaming-03-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 3" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-04-600.webp" srcset="banners/s/b2b-bgaming-04-600.webp 600w, banners/s/b2b-bgaming-04-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 4" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-05-600.webp" srcset="banners/s/b2b-bgaming-05-600.webp 600w, banners/s/b2b-bgaming-05-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 5" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-06-600.webp" srcset="banners/s/b2b-bgaming-06-600.webp 600w, banners/s/b2b-bgaming-06-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 6" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-07-600.webp" srcset="banners/s/b2b-bgaming-07-600.webp 600w, banners/s/b2b-bgaming-07-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 7" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-08-600.webp" srcset="banners/s/b2b-bgaming-08-600.webp 600w, banners/s/b2b-bgaming-08-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 8" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-09-600.webp" srcset="banners/s/b2b-bgaming-09-600.webp 600w, banners/s/b2b-bgaming-09-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 9" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-10-600.webp" srcset="banners/s/b2b-bgaming-10-600.webp 600w, banners/s/b2b-bgaming-10-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 10" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
-            <figure class="bn-item"><span class="ring bn-ring"><img src="banners/s/b2b-bgaming-11-600.webp" srcset="banners/s/b2b-bgaming-11-600.webp 600w, banners/s/b2b-bgaming-11-1080.webp 1080w" sizes="(max-width: 640px) 95vw, 600px" width="1080" height="1080" alt="Big Gaming banner 11" loading="lazy" decoding="async" draggable="false"></span><figcaption>Big Gaming</figcaption></figure>
           </div>
         </div>
       </div>
